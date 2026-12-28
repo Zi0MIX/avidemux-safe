@@ -1,0 +1,346 @@
+{
+  "profile": {
+    "host": "Avidemux 2.8.1.22260 MSVC x64",
+    "cpu": "AMD Ryzen 7 5800X3D",
+    "workers": 16,
+    "mark": "outlined white text",
+    "width": 82,
+    "height": 16,
+    "opacity_percent": 10,
+    "right_px": 160
+  },
+  "release_dll_sha256": "aed2115dd31bf76adbb26e3686f7710ef61374c332d113d1275497b33edaf8cc",
+  "long_verification_dll_sha256": "4ba53c691998511dfc102abc41a53e571edfd2542f8b9cb9cd182dc57415bc4a",
+  "reference": "SafeMP4 Copy of the same selection",
+  "long_recording": {
+    "duration_seconds": 43120.101324,
+    "width": 1280,
+    "height": 720,
+    "video": "H.264 avc3 8-bit 4:2:0",
+    "audio": "AAC",
+    "cli_wall_seconds": 683.896,
+    "cli_timing_scope": "Release process start through exit, including open, export and MP4 finalization. Excludes later validation.",
+    "realtime_factor": 63.051,
+    "copy_bytes": 12061111922,
+    "marked_bytes": 13830409554,
+    "growth_percent": 14.66944,
+    "identical_release_and_verification_mp4_sha256": true,
+    "copy_video_bytes": 11302181981,
+    "marked_video_bytes": 13071479613,
+    "video_packets": 2587206,
+    "encoder_reconstructions_checked": 2587206,
+    "matching_packet_timing_and_keyframe_flags": true,
+    "matching_compressed_audio_packets": 1857028,
+    "idr_groups": 8624,
+    "macroblocks": 9313941600,
+    "encoded_macroblocks": 195657008,
+    "retained_macroblocks": 9118284592,
+    "encoded_percent": 2.10069,
+    "predictive_replacement_slices": 2573734,
+    "seek_check": {
+      "decoders": [
+        "FFmpeg software",
+        "FFmpeg CUDA NVDEC on RTX 4070 SUPER"
+      ],
+      "metric": "matching YUV420p framecrc records",
+      "positions_seconds": [
+        0,
+        3600.367,
+        7200.367,
+        10800.367,
+        14400.367,
+        18000.367,
+        21600.367,
+        25200.367,
+        28800.367,
+        32400.367,
+        36000.367,
+        39600.367,
+        43118.1
+      ],
+      "frames_per_seek": 120,
+      "matching_pictures": 1560
+    },
+    "reopen_end_cut": {
+      "muxer": "SafeMP4",
+      "matching_picture_slice_payloads": 1502,
+      "strict_ffmpeg_decode": true
+    },
+    "outlined_text_contrast": {
+      "pictures": 2587206,
+      "stroke_pixels": 358,
+      "outline_pixels": 322,
+      "minimum": 14.4915,
+      "median": 18.1687,
+      "maximum": 19.6771,
+      "weakest_frame": 1678676,
+      "nonpositive": 0
+    }
+  },
+  "short_excerpts": {
+    "count": 12,
+    "total_pictures": 12636,
+    "all_release_and_verification_files_identical": true,
+    "matching_compressed_audio_packets": 7983,
+    "checked_reconstructions": 12636,
+    "pictures_with_positive_text_contrast": 12636,
+    "contrast_measurement": "Mean luma change at letter strokes minus the mean at the outline, relative to Copy.",
+    "samples_outside_replacement": {
+      "Y": {
+        "samples": 12259215360,
+        "unchanged": 12033544584,
+        "absolute_change_sum": 270433592,
+        "changed_over_16": 15097,
+        "max_change": 65,
+        "unchanged_percent": 98.15917,
+        "mean_absolute_error": 0.0220596
+      },
+      "U": {
+        "samples": 3064803840,
+        "unchanged": 3026876551,
+        "absolute_change_sum": 41857774,
+        "changed_over_16": 17,
+        "max_change": 21,
+        "unchanged_percent": 98.76249,
+        "mean_absolute_error": 0.0136576
+      },
+      "V": {
+        "samples": 3064803840,
+        "unchanged": 3020839087,
+        "absolute_change_sum": 49988193,
+        "changed_over_16": 174,
+        "max_change": 22,
+        "unchanged_percent": 98.5655,
+        "mean_absolute_error": 0.0163104
+      }
+    },
+    "clips": [
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 1029,
+        "copy_bytes": 8422033,
+        "marked_bytes": 9766932,
+        "growth_percent": 15.9688,
+        "encoded_macroblocks": 83152,
+        "total_macroblocks": 3704400,
+        "minimum_text_contrast": 15.899
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 1009,
+        "copy_bytes": 8202954,
+        "marked_bytes": 8849063,
+        "growth_percent": 7.8765,
+        "encoded_macroblocks": 57520,
+        "total_macroblocks": 3632400,
+        "minimum_text_contrast": 16.733
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 1151,
+        "copy_bytes": 7593088,
+        "marked_bytes": 9118495,
+        "growth_percent": 20.0894,
+        "encoded_macroblocks": 98304,
+        "total_macroblocks": 4143600,
+        "minimum_text_contrast": 16.406
+      },
+      {
+        "width": 1280,
+        "height": 536,
+        "video_packets": 1151,
+        "copy_bytes": 5435571,
+        "marked_bytes": 7189496,
+        "growth_percent": 32.2675,
+        "encoded_macroblocks": 195520,
+        "total_macroblocks": 3130720,
+        "minimum_text_contrast": 17.522
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 1261,
+        "copy_bytes": 9004494,
+        "marked_bytes": 9821511,
+        "growth_percent": 9.0734,
+        "encoded_macroblocks": 91680,
+        "total_macroblocks": 4539600,
+        "minimum_text_contrast": 16.621
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 1029,
+        "copy_bytes": 7691273,
+        "marked_bytes": 8563475,
+        "growth_percent": 11.3402,
+        "encoded_macroblocks": 80736,
+        "total_macroblocks": 3704400,
+        "minimum_text_contrast": 16.521
+      },
+      {
+        "width": 1280,
+        "height": 714,
+        "video_packets": 922,
+        "copy_bytes": 6199258,
+        "marked_bytes": 7656280,
+        "growth_percent": 23.5032,
+        "encoded_macroblocks": 154640,
+        "total_macroblocks": 3319200,
+        "minimum_text_contrast": 16.97
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 1201,
+        "copy_bytes": 4595783,
+        "marked_bytes": 5012440,
+        "growth_percent": 9.0661,
+        "encoded_macroblocks": 81840,
+        "total_macroblocks": 4323600,
+        "minimum_text_contrast": 16.916
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 1029,
+        "copy_bytes": 7982656,
+        "marked_bytes": 8567857,
+        "growth_percent": 7.3309,
+        "encoded_macroblocks": 40864,
+        "total_macroblocks": 3704400,
+        "minimum_text_contrast": 17.391
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "video_packets": 1022,
+        "copy_bytes": 12995325,
+        "marked_bytes": 14340971,
+        "growth_percent": 10.3548,
+        "encoded_macroblocks": 264360,
+        "total_macroblocks": 8339520,
+        "minimum_text_contrast": 17.324
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 931,
+        "copy_bytes": 6026429,
+        "marked_bytes": 7315450,
+        "growth_percent": 21.3895,
+        "encoded_macroblocks": 58608,
+        "total_macroblocks": 3351600,
+        "minimum_text_contrast": 17.322
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "video_packets": 901,
+        "copy_bytes": 5541316,
+        "marked_bytes": 5944853,
+        "growth_percent": 7.2823,
+        "encoded_macroblocks": 42256,
+        "total_macroblocks": 3243600,
+        "minimum_text_contrast": 17.199
+      }
+    ]
+  },
+  "six_source_consecutive_saves": {
+    "source_count": 6,
+    "all_packet_checks_passed": true,
+    "strict_decode": true,
+    "all_pictures_positive_text_contrast": true,
+    "selections": {
+      "all": {
+        "packets": [
+          6700,
+          4798
+        ],
+        "minimum_contrast": 15.8988
+      },
+      "tail": {
+        "packets": [
+          2290,
+          1640
+        ],
+        "minimum_contrast": 15.8988
+      },
+      "first": {
+        "packets": [
+          2230,
+          1597
+        ],
+        "minimum_contrast": 16.5207
+      },
+      "middle": {
+        "packets": [
+          3441,
+          2464
+        ],
+        "minimum_contrast": 16.4063
+      }
+    }
+  },
+  "vfr_two_track_test": {
+    "fixture": "Synthetic 3 seconds, two AAC tracks",
+    "video_packets": 164,
+    "audio_sample_rates": [
+      44100,
+      48000
+    ],
+    "matching_audio_packets": [
+      130,
+      141
+    ],
+    "matching_variable_presentation_times": true
+  },
+  "sample_decoders": {
+    "pictures_with_edit_list_disabled": 1201,
+    "reference": "FFmpeg software decoding, YUV420p framecrc",
+    "matching_decoders": [
+      "D3D11VA",
+      "DXVA2",
+      "CUDA",
+      "h264_cuvid"
+    ]
+  },
+  "logo_height_trial": {
+    "copy_bytes": 4595783,
+    "source_dimensions": [
+      1280,
+      720
+    ],
+    "video_packets": 1201,
+    "audio_packets": 860,
+    "heights": [
+      {
+        "height": 16,
+        "width": 82,
+        "encoded_blocks": 81840,
+        "marked_bytes": 5012440
+      },
+      {
+        "height": 32,
+        "width": 172,
+        "encoded_blocks": 236720,
+        "marked_bytes": 5590353
+      },
+      {
+        "height": 48,
+        "width": 262,
+        "encoded_blocks": 341200,
+        "marked_bytes": 6045767
+      },
+      {
+        "height": 64,
+        "width": 350,
+        "encoded_blocks": 447360,
+        "marked_bytes": 6563768
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "profile": {
+    "host": "Avidemux 2.8.1.22260 MSVC x64",
+    "cpu": "AMD Ryzen 7 5800X3D",
+    "workers": 16,
+    "mark": "outlined white text",
+    "width": 172,
+    "height": 32,
+    "opacity_percent": 10,
+    "right_px": 160
+  },
+  "release_dll_sha256": "7b2b8d9493dfdf979bc43db075e2d409109cdfc9d06e069c2136ee8d8e64b090",
+  "long_verification_dll_sha256": "fd19521afc88bd7f38a7bc8f7d1ebed82e1ba0f5a292598703a0fbd4eb903cdf",
+  "sample_verification_dll_sha256": "70f725e5d8004fce26157072896c2f3fc5e6e79a22b91cf16b2e8578dcdeca49",
+  "reference": "SafeMP4 Copy of the same selection for timing, packet payloads and growth. The 16 px baseline is recorded in watermark.json.",
+  "long_recording": {
+    "duration_seconds": 43120.101324,
+    "width": 1280,
+    "height": 720,
+    "video": "H.264 avc3 8-bit 4:2:0",
+    "audio": "AAC",
+    "cli_wall_seconds": 1444.916,
+    "verification_cli_wall_seconds": 1202.027,
+    "cli_timing_scope": "Process start to exit including open and MP4 finalization. Exports overlapped with other decodes, exports and checks. Timings are not isolated benchmarks.",
+    "copy_bytes": 12061111922,
+    "marked_bytes": 16155195913,
+    "growth_percent": 33.9445,
+    "increase_from_16px_percent": 16.80924,
+    "copy_video_bytes": 11302181981,
+    "marked_video_bytes": 15396265972,
+    "identical_release_and_verification_mp4_sha256": true,
+    "matching_packet_timing_and_keyframe_flags": true,
+    "matching_non_picture_nal_units": true,
+    "matching_compressed_audio_packets": 1857028,
+    "encoder_reconstructions_checked": 2587206,
+    "changed_picture_payloads_from_16px": 2587096,
+    "equal_payloads_from_16px": {
+      "identical_video_payloads": 110,
+      "identical_payloads_with_different_decoded_letters": 110,
+      "predictive_replacement_slices": 110,
+      "minimum_16px_contrast": 17.7282,
+      "minimum_32px_contrast": 19.9877,
+      "minimum_contrast_gain_left_of_16px_canvas": 19.8155,
+      "minimum_changed_luma_samples_in_32px_canvas": 3779,
+      "identical_keyframes": 0,
+      "measurement": "All identical 16 px and 32 px video packets were decoded with their own reference pictures. Measured each imprint relative to Copy, then the contrast change from 16 to 32 px in the 90 px strip of the enlarged mark left of the original canvas."
+    },
+    "reopen_end_cut": {
+      "muxer": "SafeMP4",
+      "matching_picture_slice_payloads": 1502,
+      "strict_ffmpeg_decode": true
+    },
+    "seek_check": {
+      "decoders": [
+        "FFmpeg software",
+        "FFmpeg CUDA NVDEC on RTX 4070 SUPER"
+      ],
+      "positions_seconds": [
+        0,
+        3600.367,
+        7200.367,
+        10800.367,
+        14400.367,
+        18000.367,
+        21600.367,
+        25200.367,
+        28800.367,
+        32400.367,
+        36000.367,
+        39600.367,
+        43118.1
+      ],
+      "matching_frame_checksums": 1560
+    },
+    "outlined_text_contrast": {
+      "pictures": 2587206,
+      "stroke_pixels": 1562,
+      "outline_pixels": 1284,
+      "minimum": 18.8343,
+      "median": 20.1707,
+      "maximum": 20.9679,
+      "weakest_packet": 1935046,
+      "nonpositive": 0,
+      "measurement": "Mean luma change at calibrated letter strokes minus the mean at the outline, relative to the original recording. Source and marked pictures matched by packet index."
+    },
+    "video_packets": 2587206,
+    "idr_groups": 8624,
+    "macroblocks": 9313941600,
+    "encoded_macroblocks": 546224800,
+    "retained_macroblocks": 8767716800,
+    "encoded_percent": 5.86459,
+    "predictive_replacement_slices": 2572600
+  },
+  "sample_720p": {
+    "description": "One 20-second selection at each height. Packet counts are video then AAC. Stroke rows count the vertical span of pixels reaching luma 30 on a limited-range black test clip. Text contrast is relative to the unmarked selection. Hardware check compares software with NVDEC on all stored pictures.",
+    "sizes": [
+      {
+        "packets": [
+          1201,
+          860
+        ],
+        "video_bytes_before": 4249477,
+        "video_bytes_after": 4666134,
+        "size_before": 4595783,
+        "size_after": 5012440,
+        "width": 82,
+        "height": 16,
+        "encoded_blocks": 81840,
+        "total_blocks": 4323600,
+        "stroke_rows": 10,
+        "minimum_text_contrast": 16.9159,
+        "all_reconstructions_match": true,
+        "hardware_matches": true,
+        "release_and_verifier_identical": true,
+        "retained_coding_sample_differences": {
+          "Y": {
+            "samples": 1085890560,
+            "unchanged": 1072477924,
+            "absolute_change_sum": 15451619,
+            "max_change": 22,
+            "changed_over_16": 23,
+            "unchanged_percent": 98.76483,
+            "mean_absolute_error": 0.0142294
+          },
+          "U": {
+            "samples": 271472640,
+            "unchanged": 268531002,
+            "absolute_change_sum": 3053890,
+            "max_change": 7,
+            "changed_over_16": 0,
+            "unchanged_percent": 98.91641,
+            "mean_absolute_error": 0.0112493
+          },
+          "V": {
+            "samples": 271472640,
+            "unchanged": 268052353,
+            "absolute_change_sum": 3640020,
+            "max_change": 10,
+            "changed_over_16": 0,
+            "unchanged_percent": 98.7401,
+            "mean_absolute_error": 0.0134084
+          }
+        },
+        "encoded_percent": 1.89287
+      },
+      {
+        "packets": [
+          1201,
+          860
+        ],
+        "video_bytes_before": 4249477,
+        "video_bytes_after": 5066942,
+        "size_before": 4595783,
+        "size_after": 5413248,
+        "width": 126,
+        "height": 24,
+        "encoded_blocks": 202640,
+        "total_blocks": 4323600,
+        "stroke_rows": 16,
+        "minimum_text_contrast": 18.778,
+        "all_reconstructions_match": true,
+        "hardware_matches": true,
+        "release_and_verifier_identical": true,
+        "retained_coding_sample_differences": {
+          "Y": {
+            "samples": 1054965760,
+            "unchanged": 1041571723,
+            "absolute_change_sum": 15483698,
+            "max_change": 20,
+            "changed_over_16": 21,
+            "unchanged_percent": 98.73038,
+            "mean_absolute_error": 0.014677
+          },
+          "U": {
+            "samples": 263741440,
+            "unchanged": 261061824,
+            "absolute_change_sum": 2757887,
+            "max_change": 5,
+            "changed_over_16": 0,
+            "unchanged_percent": 98.984,
+            "mean_absolute_error": 0.0104568
+          },
+          "V": {
+            "samples": 263741440,
+            "unchanged": 260688994,
+            "absolute_change_sum": 3301287,
+            "max_change": 10,
+            "changed_over_16": 0,
+            "unchanged_percent": 98.84264,
+            "mean_absolute_error": 0.0125171
+          }
+        },
+        "encoded_percent": 4.68684
+      },
+      {
+        "packets": [
+          1201,
+          860
+        ],
+        "video_bytes_before": 4249477,
+        "video_bytes_after": 5244047,
+        "size_before": 4595783,
+        "size_after": 5590353,
+        "width": 172,
+        "height": 32,
+        "encoded_blocks": 236720,
+        "total_blocks": 4323600,
+        "stroke_rows": 22,
+        "minimum_text_contrast": 19.7486,
+        "all_reconstructions_match": true,
+        "hardware_matches": true,
+        "release_and_verifier_identical": true,
+        "retained_coding_sample_differences": {
+          "Y": {
+            "samples": 1046241280,
+            "unchanged": 1031145307,
+            "absolute_change_sum": 17381916,
+            "max_change": 20,
+            "changed_over_16": 45,
+            "unchanged_percent": 98.55712,
+            "mean_absolute_error": 0.0166137
+          },
+          "U": {
+            "samples": 261560320,
+            "unchanged": 259062124,
+            "absolute_change_sum": 2586568,
+            "max_change": 6,
+            "changed_over_16": 0,
+            "unchanged_percent": 99.04489,
+            "mean_absolute_error": 0.009889
+          },
+          "V": {
+            "samples": 261560320,
+            "unchanged": 258592185,
+            "absolute_change_sum": 3230716,
+            "max_change": 12,
+            "changed_over_16": 0,
+            "unchanged_percent": 98.86522,
+            "mean_absolute_error": 0.0123517
+          }
+        },
+        "encoded_percent": 5.47507
+      }
+    ]
+  }
+}

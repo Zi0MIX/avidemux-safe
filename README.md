@@ -1,7 +1,20 @@
-# Avidemux MP4 source-header plugin
+# Avidemux Safe MP4
 
-Experimental Windows x64 plugin for lossless append, cut, and part exports
-from mixed 4K Video Downloader and Twitch Leecher DX H.264 downloads.
+Two experimental MP4 outputs for the exact Windows x64 Avidemux 2.8.1.22260
+MSVC build. Keep video and audio on **Copy** and choose the output when saving.
+
+| Output format | Use it for | Video processing |
+| --- | --- | --- |
+| MP4 with source headers (POC) | Lossless H.264 cuts and joins | Copies the coded pictures and inserts source headers |
+| [MP4 with watermark](docs/watermark.md) | Permanent text or a transparent PNG on every frame | Decodes every picture and selectively re-encodes the end of each one |
+
+Version 0.2.0 adds the optional watermark output. The original SafeMP4
+plugin remains the default. Both outputs retain the compressed audio.
+
+## Lossless cuts and joins
+
+SafeMP4 supports append, cut and part exports from mixed 4K Video Downloader
+and Twitch Leecher DX H.264 downloads.
 
 The tested files have matching visible video properties but different H.264
 decoder settings. Ordinary Avidemux Copy exports can retain the wrong settings
@@ -18,9 +31,15 @@ correction in memory at startup, even when another output format is selected.
 It changes neither media nor the original reader DLL on disk. See
 [the reader fix and its limits](docs/fragmented-mp4.md).
 
-## Use the included DLL
+## Set up a portable copy
 
-Requirements:
+Download and extract `avidemux-safe-mp4-v0.2.0.zip` from the
+[release page](https://github.com/Zi0MIX/avidemux-safe/releases/tag/v0.2.0).
+This package includes both compiled plugins. The Git checkout and GitHub's
+automatic source archives contain the SafeMP4 binary and the
+[build instructions for MarkedMP4](docs/watermark.md#build-and-setup).
+
+Setup requires the following software.
 
 - Windows x64.
 - The exact Avidemux 2.8.1.22260 MSVC x64 build described in
@@ -28,35 +47,49 @@ Requirements:
 - Python 3.10 or later to create the portable folder. Python is not needed
   when editing or saving in that folder.
 
-From a PowerShell terminal in this repository:
+For the lossless output, run these commands from the extracted directory
+in PowerShell.
 
     python setup_portable.py
     .\portable\avidemux_portable.exe
+
+For a separate copy that starts with **MP4 with watermark**, use the
+release ZIP and replace the example text with your own label.
+
+    python setup_portable.py --watermark-plugin --watermark-text "Your label" --watermark-height 32
+    .\portable-watermark\avidemux_portable.exe
+
+Under **Output Format → Configure**, choose text or a PNG, set opacity,
+height and right margin, then preview the mark. The output is lossy.
+Use a short selection to check placement and file growth. Read the
+[input restrictions](docs/watermark.md#scope-and-safeguards) before a long
+export. To add the option to an existing installation, see
+[installed app setup](docs/watermark.md#install-in-an-existing-app).
 
 The setup tool copies the installed application into a fresh, separate
 directory and adds the plugin. It checks the exact dependency hashes first.
 It creates clean portable settings, with automatic update checks disabled.
 It does not change the installed app or copy your personal settings.
 
-For a different installation location:
+Use `--source` to specify another installation location.
 
     python setup_portable.py --source "E:\Apps\Avidemux 2.8 VC++ 64bits"
 
-In the portable app:
+To make a lossless export in either app, follow these steps.
 
 1. Load, append, and cut the footage as usual.
 2. Keep Video Output and Audio Output on Copy.
 3. Select MP4 with source headers (POC) as Output Format.
 4. Set A/B markers and use normal Save for each part.
 
-The portable settings select that output format by default. Loading a saved
-project can override it, so check the dropdown afterwards. Normal keyframe
-restrictions for Copy cuts still apply. The core may still show its existing
+Loading a saved project can override the default, so check the dropdown
+afterwards. Normal keyframe restrictions for Copy cuts still apply.
+The core may still show its existing
 codec-setting compatibility warning.
 The GUI loads `defaultSettings.py` automatically; CLI scripts must load it
 explicitly with `--run`.
 
-## Build from source
+## Build SafeMP4 from source
 
 Install [Zig 0.15.2](https://ziglang.org/download/), the compiler used for the
 tested DLL. Its archive URL and checksum are preserved in
@@ -125,13 +158,14 @@ message. The focused regression is in [tests/recovery.py](tests/recovery.py).
 ## Repository contents
 
 - src: the native plugin source.
-- binaries: the tested DLL and its checksum.
+- binaries: the tested SafeMP4 DLL and checksum, plus MarkedMP4 in the release ZIP.
 - build.py and setup_portable.py: standalone build and isolated setup tools.
+- build_watermark.py and src/watermark: optional selective H.264 watermark output.
 - settings: clean portable defaults.
 - compatibility: exact supported original binary fingerprints.
 - docs: implementation notes and upstream ABI reference snapshots.
 - evidence: original verification records with machine-specific paths removed.
-- tests: a smoke check using caller-supplied source samples.
+- tests: packet, reader, watermark and export checks.
 
 Generated applications, test outputs, and build files are ignored.
 

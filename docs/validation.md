@@ -3,6 +3,10 @@
 The original evidence records describe the v0.1.0 DLL. Later regression
 checks are recorded separately below and in evidence.
 
+The optional **MP4 with watermark** plugin has its own
+[measurements and verification procedure](watermark.md#measured-results).
+The lossless comparisons below apply to the standard SafeMP4 output.
+
 ## Original tests
 
 The local source samples were created from five YouTube downloads and two

@@ -28,3 +28,19 @@ The compiler used was Zig 0.15.2, available from https://ziglang.org/download/.
 Zig itself is an external build dependency and is not bundled.
 
 This package includes no downloaded footage or personal Avidemux preferences.
+
+## Optional MarkedMP4 build
+
+The separate watermark DLL statically links modified copies of the H.264
+decoder from FFmpeg 7.1.6 (LGPL-2.1-or-later) and the x264 encoder, core 164
+r3108 31e19f9 (GPL-2.0-or-later). The combined plugin is GPL-2.0-or-later.
+The portable application supplies its own original muxer and reader DLLs.
+The optional build uses MinGW-w64 and NASM.
+
+[build_watermark.py](build_watermark.py) lists the exact archive URLs and
+SHA-256 digests. The changes to upstream code are in
+[patch_decoder.py](src/watermark/patch_decoder.py),
+[patch_encoder.py](src/watermark/patch_encoder.py) and the adjacent headers.
+The source archives contain the upstream notices and licenses. Include the
+corresponding sources, changes and build instructions when redistributing
+the compiled optional plugin.

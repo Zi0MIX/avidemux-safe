@@ -3,6 +3,7 @@ __pycache__/
 /build/
 /portable/
 /portable-built/
+/portable-watermark/
 /test-output/
 .zig-cache/
 zig-out/

@@ -1,0 +1,12 @@
+#define ID_MARK_DIALOG 201
+#define ID_TEXT 202
+#define ID_IMAGE 203
+#define ID_CAPTION 204
+#define ID_PATH 205
+#define ID_BROWSE 206
+#define ID_OPACITY 207
+#define ID_HEIGHT 208
+#define ID_PREVIEW 209
+#define ID_NOTICE 210
+#define ID_MARGIN 211
+#define ID_OUTLINE 212

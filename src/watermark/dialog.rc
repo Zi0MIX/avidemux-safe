@@ -1,0 +1,29 @@
+#include <windows.h>
+#include "dialog.h"
+
+ID_MARK_DIALOG DIALOGEX 0, 0, 336, 240
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "MP4 with watermark"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT           "Burn a watermark into the bottom-right corner of every frame.", -1, 12, 10, 312, 13
+    AUTORADIOBUTTON "Text", ID_TEXT, 12, 30, 45, 14, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "PNG", ID_IMAGE, 12, 52, 45, 14, WS_TABSTOP
+    EDITTEXT        ID_CAPTION, 66, 29, 258, 15, ES_AUTOHSCROLL | WS_GROUP
+    EDITTEXT        ID_PATH, 66, 51, 202, 15, ES_AUTOHSCROLL | WS_GROUP
+    PUSHBUTTON      "Browse...", ID_BROWSE, 272, 50, 52, 17
+    LTEXT           "Opacity", -1, 12, 80, 36, 12
+    EDITTEXT        ID_OPACITY, 49, 77, 28, 15, ES_NUMBER | ES_RIGHT
+    LTEXT           "%", -1, 80, 80, 10, 12
+    LTEXT           "Height", -1, 102, 80, 32, 12
+    COMBOBOX        ID_HEIGHT, 134, 77, 52, 85, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Right margin", -1, 204, 80, 54, 12
+    EDITTEXT        ID_MARGIN, 262, 77, 40, 15, ES_NUMBER | ES_RIGHT
+    LTEXT           "px", -1, 306, 80, 16, 12
+    LTEXT           "Preview", -1, 12, 102, 116, 11
+    AUTOCHECKBOX    "Dark outline on text", ID_OUTLINE, 224, 99, 100, 14, WS_TABSTOP
+    CONTROL         "", ID_PREVIEW, "STATIC", SS_OWNERDRAW, 12, 115, 312, 46
+    LTEXT           "", ID_NOTICE, 12, 167, 312, 27
+    DEFPUSHBUTTON   "Save", IDOK, 210, 210, 55, 18
+    PUSHBUTTON      "Cancel", IDCANCEL, 269, 210, 55, 18
+END

@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0",
+  "host": "Avidemux 2.8.1.22260 MSVC x64",
+  "safe_mp4_dll_sha256": "6cb8c9ece3ef2a686a2c84bdf0c7728bc609edbd74e8ed68625b5bccaf8cceb1",
+  "marked_mp4_dll_sha256": "5afa9b7a37bf82539d36dd72fc9ed5aae02f03ba5211fad527e1178ae0c02137",
+  "verification_dll_sha256": "530c2ad0db4627fcb196cf3ef3f01e95a3eecf3914379cb58ce3d0e7aae6df4b",
+  "previous_32px_dll_sha256": "7b2b8d9493dfdf979bc43db075e2d409109cdfc9d06e069c2136ee8d8e64b090",
+  "fixture": {
+    "description": "FFmpeg testsrc2 with silent stereo audio, five seconds",
+    "width": 1280,
+    "height": 720,
+    "fps": 60,
+    "codec": "libx264",
+    "preset": "veryfast",
+    "crf": 20,
+    "threads": 5,
+    "gop": 60,
+    "b_frames": 3,
+    "audio": "AAC 48000 Hz",
+    "input_sha256": "26a271ee8328d7945e16722d3121d5702cb501f59dcc02caac907c6dda4c046d"
+  },
+  "mark": {
+    "type": "outlined white text",
+    "width": 172,
+    "height": 32,
+    "opacity_percent": 10,
+    "right_px": 160
+  },
+  "result": {
+    "pictures": 300,
+    "matching_aac_packets": 235,
+    "marked_bytes": 3425754,
+    "marked_sha256": "a452b4dfaadffb3a94225d048d5a229f86a09ffe4f80ecee2a1238c54e004a66",
+    "copy_sha256": "914b5173a73b353ea8e2a05c09e7b0ad41eac422722ba8e07f248740b1bee2c8",
+    "matching_picture_reconstructions": 300,
+    "minimum_text_contrast": 23.1255,
+    "identical_marked_outputs": [
+      "previous 32 px build",
+      "v0.2.0 verification build",
+      "v0.2.0 portable GUI",
+      "v0.2.0 portable CLI",
+      "v0.2.0 installed GUI",
+      "v0.2.0 installed CLI"
+    ],
+    "existing_safemp4_startup_preserved": true
+  },
+  "source_build_checks": {
+    "packet_hook": true,
+    "fragment_reader": true,
+    "smoke_join_frames": 540,
+    "recovery_point_frames": 73,
+    "fragment_offset_shift": 4294967296,
+    "watermark_suite": true
+  }
+}
